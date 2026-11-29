@@ -6,7 +6,7 @@
   inputs,
   ...
 }: let
-  opencode = inputs.opencode.packages.x86_64-linux.opencode;
+  opencode = inputs.nixpkgs-unstable.legacyPackages.x86_64-linux.opencode;
 in {
   programs.opencode = {
     enable = true;

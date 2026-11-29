@@ -5,7 +5,9 @@
   lib,
   inputs,
   ...
-}: {
+}: let
+  nvim = inputs.nixpkgs-unstable.legacyPackages.x86_64-linux.neovim-unwrapped;
+in {
   home.file = {
     ".local/share/nvim/site/pack/paks/start/visimp".source = pkgs.fetchFromGitHub {
       owner = "visimp";
@@ -17,7 +19,7 @@
 
   programs.neovim = {
     enable = true;
-    package = inputs.nixpkgs-unstable.legacyPackages.x86_64-linux.neovim-unwrapped;
+    package = nvim;
     viAlias = true;
     vimAlias = true;
     vimdiffAlias = true;
