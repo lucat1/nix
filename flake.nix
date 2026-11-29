@@ -54,6 +54,13 @@
       pkgs = import nixpkgs {
         system = "x86_64-linux";
         config.allowUnfree = true;
+        overlays = [
+          # TODO: remove this overlay once nixos-26.05's deno/rusty-v8
+          # builds again; until then use the (cached, working) unstable build.
+          (_final: _prev: {
+            deno = inputs.nixpkgs-unstable.legacyPackages.${vars.arch}.deno;
+          })
+        ];
       };
 
       modules = [
