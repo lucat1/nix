@@ -76,9 +76,6 @@
     ghostscript # required by previous
     mpv
 
-    zotero # TODO: remove
-    surfer # TODO: remove
-
     kubectl
     kubectx
     k9s
