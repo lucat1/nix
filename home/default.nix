@@ -44,6 +44,7 @@
     ./programs/foot.nix
     ./programs/nvim.nix
     ./programs/opencode.nix
+    ./programs/rex.nix
 
     ./programs/basic.nix
     ./programs/bat.nix
