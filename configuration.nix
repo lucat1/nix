@@ -117,7 +117,7 @@ in {
   users.groups."${vars.user}" = {};
   users.users."${vars.user}" = {
     isNormalUser = true;
-    extraGroups = ["wheel" "video" "audio" vars.user "scanner" "lp" "networkmanager"];
+    extraGroups = ["wheel" "video" "audio" vars.user "scanner" "lp" "networkmanager" "rex"];
     shell = pkgs.zsh;
   };
   security.sudo.wheelNeedsPassword = false;
@@ -176,6 +176,8 @@ in {
 
   services.tailscale.enable = true;
   services.tailscale.useRoutingFeatures = "client";
+
+  services.rex.enable = true;
 
   services.udev.extraHwdb = ''
     evdev:input:b0003v05ACp021E*
