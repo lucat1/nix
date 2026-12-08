@@ -44,7 +44,7 @@
     ./programs/foot.nix
     ./programs/nvim.nix
     ./programs/opencode.nix
-    ./programs/rex.nix # need to update my iOS to 26+
+    # ./programs/rex.nix # need to update my iOS to 26+
 
     ./programs/basic.nix
     ./programs/bat.nix
