@@ -87,6 +87,7 @@
           };
           home-manager.sharedModules = [
             nix-index-database.homeModules.nix-index
+            rex.homeManagerModules.default
           ];
           home-manager.extraSpecialArgs = {
             vars = vars;
